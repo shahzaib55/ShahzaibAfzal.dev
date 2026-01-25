@@ -21,7 +21,6 @@ const nextConfig = {
   
   // Experimental optimizations
   experimental: {
-    optimizeCss: true, // Optimize CSS
     optimizePackageImports: ['framer-motion', 'lucide-react', '@radix-ui/react-accordion'], // Tree-shake heavy packages
   },
   

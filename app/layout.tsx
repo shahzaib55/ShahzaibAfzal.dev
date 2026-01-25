@@ -6,7 +6,7 @@ import { Toaster } from "sonner"
 import { WebVitals } from "./web-vitals"
 
 // Optimize font loading with display swap and preload
-const inter = Inter({ 
+const inter = Inter({
   subsets: ["latin"],
   display: 'swap',
   preload: true,
@@ -14,17 +14,20 @@ const inter = Inter({
 })
 
 export const metadata: Metadata = {
-  title: "Shahzaib Afzal - Full Stack Developer",
+  title: "Walid Omar - Full Stack Developer",
   description:
-    "Professional portfolio of Shahzaib Afzal, a skilled Full Stack Developer with expertise in React, Node.js, and modern web technologies.",
+    "Professional portfolio of Walid Omar, a skilled Full Stack Developer with expertise in React, Node.js, and modern web technologies.",
   keywords: "Full Stack Developer, React, Node.js, JavaScript, Web Development, Software Engineer",
-  authors: [{ name: "Shahzaib Afzal" }],
+  authors: [{ name: "Walid Omar" }],
   openGraph: {
-    title: "Shahzaib Afzal - Full Stack Developer",
+    title: "Walid Omar - Full Stack Developer",
     description: "Professional portfolio showcasing modern web development projects and expertise",
     type: "website",
   },
-    generator: 'v0.app'
+  icons: {
+    icon: "/icon.png",
+  },
+  generator: 'v0.app'
 }
 
 export default function RootLayout({

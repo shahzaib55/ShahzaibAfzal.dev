@@ -9,10 +9,13 @@ import { createClient } from "@supabase/supabase-js"
 import { toast } from "sonner"
 
 // Initialize Supabase client
-const supabase = createClient(
-  process.env.NEXT_PUBLIC_SUPABASE_URL!,
-  process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
-)
+const supabaseUrl = process.env.NEXT_PUBLIC_SUPABASE_URL || ""
+const supabaseAnonKey = process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || ""
+
+// Only create the client if we have the credentials, otherwise use a proxy or check before use
+const supabase = (supabaseUrl && supabaseAnonKey)
+  ? createClient(supabaseUrl, supabaseAnonKey)
+  : null as any
 
 export default function Contact() {
   const ref = useRef(null)
@@ -30,6 +33,9 @@ export default function Contact() {
     setIsSubmitting(true)
 
     try {
+      if (!supabase) {
+        throw new Error("Supabase is not configured. Please add NEXT_PUBLIC_SUPABASE_URL and NEXT_PUBLIC_SUPABASE_ANON_KEY to your environment variables.")
+      }
       // Insert data into Supabase
       const { data, error } = await supabase.from("contact_messages").insert([
         {
@@ -73,10 +79,10 @@ export default function Contact() {
     {
       icon: Mail,
       title: "Email",
-      value: "safzal.web@gmail.com",
+      value: "walid.omar.dev@gmail.com",
       description: "Send me an email anytime!",
       color: "from-blue-500 to-cyan-600",
-      href: "mailto:safzal.web@gmail.com",
+      href: "mailto:walid.omar.dev@gmail.com",
     },
     {
       icon: MapPin,
@@ -304,8 +310,8 @@ export default function Contact() {
         className="mt-20 pt-8 border-t border-gray-700/30 text-center"
       >
         <div className="flex flex-col sm:flex-row items-center justify-between max-w-7xl mx-auto px-6 lg:px-8">
-          <p className="text-gray-400 mb-4 sm:mb-0">© 2025 Shahzaib Afzal. All rights reserved.</p>
-          <p className="text-gray-500 text-sm">Built with Next.js, Tailwind CSS & Framer Motion</p>
+          <p className="text-gray-400 mb-4 sm:mb-0">© 2026 Walid Omar. All rights reserved.</p>
+          <p className="text-gray-500 text-sm">Crafting exceptional digital experiences through innovation and precision.</p>
         </div>
       </motion.div>
     </section>

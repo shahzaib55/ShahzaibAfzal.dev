@@ -7,40 +7,47 @@ import { Code, Database, Cloud, Wrench, Zap, Users } from "lucide-react"
 
 const skillCategories = [
   {
-    title: "Front-End Development",
+    title: "Languages & Frameworks",
     icon: Code,
     color: "#3B82F6",
-    skills: ["React (Redux)", "HTML", "CSS", "Tailwind CSS", "Bootstrap", "Vue.js"],
+    skills: ["Node.js", "TypeScript", "JavaScript (OOP)", "Nest.js", "Fastify.js", "Express.js", "Laravel", "RESTful APIs"],
   },
   {
-    title: "Back-End Development",
+    title: "Frontend Development",
+    icon: Zap,
+    color: "#06B6D4",
+    skills: ["React.js", "Next.js", "Redux", "HTML / CSS", "Tailwind CSS", "Chart.js", "D3.js", "Bootstrap", "Vue.js"],
+  },
+  {
+    title: "Data Management",
     icon: Database,
     color: "#10B981",
-    skills: ["Node.js", "Express.js", "Laravel", "RESTful APIs"],
+    skills: [
+      "PostgreSQL (Advanced Indexing/Partitioning)",
+      "MongoDB (Sharding/Replication)",
+      "Redis",
+      "GraphQL",
+      "MySQL",
+      "Prisma",
+    ],
   },
   {
-    title: "Databases",
+    title: "Infrastructure & DevOps",
     icon: Cloud,
     color: "#8B5CF6",
-    skills: ["MongoDB", "MySQL", "PostgreSQL", "Prisma"],
+    skills: ["AWS", "Docker", "Kubernetes", "Vercel", "RabbitMQ", "Kafka", "Nginx", "Netlify", "Render"],
   },
   {
-    title: "DevOps & Cloud",
+    title: "Architecture & Patterns",
     icon: Wrench,
     color: "#F59E0B",
-    skills: ["AWS", "Docker", "Nginx", "Vercel", "Netlify", "Render", "Kinsta", "Hostinger"],
+    skills: ["Saga Pattern", "CQRS", "Outbox/Inbox Patterns", "Microservices", "WebSockets", "Swagger", "Payment Integration"],
   },
   {
-    title: "Real-Time & APIs",
-    icon: Zap,
-    color: "#EF4444",
-    skills: ["WebSocket", "GraphQL", "Swagger", "Third-party APIs", "Payment Integrations"],
-  },
-  {
-    title: "Tools & Collaboration",
+    title: "Testing & Productivity",
     icon: Users,
-    color: "#8B5CF6",
-    skills: ["Git", "Jira", "Slack", "ClickUp", "Trello", "Jest"],
+    color: "#EF4444",
+    skills: ["TDD (Jest, Cypress)", "ELK Stack", "Git", "Jira", "Slack", "ClickUp", "Trello", "CI/CD Workflows"],
   },
 ]
 

@@ -29,6 +29,7 @@ const Projects = dynamic(() => import("@/components/sections/projects"), {
 })
 
 const Contact = dynamic(() => import("@/components/sections/contact"), {
+  ssr: false,
   loading: () => <SectionSkeleton />,
 })
 

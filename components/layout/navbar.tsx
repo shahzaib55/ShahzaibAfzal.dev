@@ -35,9 +35,8 @@ export default function Navbar() {
 
   return (
     <motion.nav
-      className={`fixed top-0 left-0 right-0 z-40 transition-all duration-500 ${
-        scrolled ? "bg-[#0a0a0a]/90 backdrop-blur-xl border-b border-purple-500/10 shadow-2xl" : "bg-transparent"
-      }`}
+      className={`fixed top-0 left-0 right-0 z-40 transition-all duration-500 ${scrolled ? "bg-[#0a0a0a]/90 backdrop-blur-xl border-b border-purple-500/10 shadow-2xl" : "bg-transparent"
+        }`}
       initial={{ y: -100 }}
       animate={{ y: 0 }}
       transition={{ duration: 0.8, ease: "easeOut" }}
@@ -48,7 +47,7 @@ export default function Navbar() {
           <motion.div className="flex-shrink-0" whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
             <div className="relative">
               <div className="w-12 h-12 rounded-xl bg-gradient-to-r from-purple-600 to-violet-600 flex items-center justify-center">
-                <span className="text-white font-bold text-lg">SA</span>
+                <span className="text-white font-bold text-lg">WO</span>
               </div>
               <div className="absolute inset-0 rounded-xl bg-gradient-to-r from-purple-600 to-violet-600 opacity-20 blur-lg" />
             </div>

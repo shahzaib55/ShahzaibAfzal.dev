@@ -2,17 +2,17 @@
 
 import { motion, useReducedMotion } from "framer-motion"
 import { useState, useEffect, useMemo } from "react"
-import { 
-  SiReact, 
-  SiNodedotjs, 
-  SiMongodb, 
-  SiAmazon, 
-  SiDocker, 
-  SiGraphql, 
-  SiTypescript, 
-  SiNextdotjs, 
-  SiPostgresql, 
-  SiRedis 
+import {
+  SiReact,
+  SiNodedotjs,
+  SiMongodb,
+  SiAmazon,
+  SiDocker,
+  SiGraphql,
+  SiTypescript,
+  SiNextdotjs,
+  SiPostgresql,
+  SiRedis
 } from "react-icons/si"
 import type { IconType } from "react-icons"
 
@@ -43,7 +43,7 @@ export default function RealisticGlobe() {
     const handleMouseMove = (e: MouseEvent) => {
       const now = Date.now()
       if (now - lastUpdate < throttleMs) return
-      
+
       const rect = document.getElementById("globe-container")?.getBoundingClientRect()
       if (rect) {
         cancelAnimationFrame(rafId)
@@ -240,7 +240,7 @@ export default function RealisticGlobe() {
           whileHover={{ scale: 1.1 }}
         >
           <div className="flex items-center justify-center h-full">
-            <span className="text-white font-bold text-xl">SA</span>
+            <span className="text-white font-bold text-xl">WO</span>
           </div>
 
           {/* Inner highlight */}
