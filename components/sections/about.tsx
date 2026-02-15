@@ -48,9 +48,9 @@ export default function About() {
                   <div className="flex items-center justify-center h-full">
                     <div className="text-center">
                       <div className="w-32 h-32 bg-gradient-to-r from-purple-500 to-violet-600 rounded-full mx-auto mb-4 flex items-center justify-center">
-                        <span className="text-4xl font-bold text-white">WO</span>
+                        <span className="text-4xl font-bold text-white">SA</span>
                       </div>
-                      <h3 className="text-xl font-semibold text-white mb-2">Walid Omar</h3>
+                      <h3 className="text-xl font-semibold text-white mb-2">Shahzaib Afzal</h3>
                       <p className="text-purple-400">Full Stack Developer</p>
                     </div>
                   </div>
@@ -91,7 +91,7 @@ export default function About() {
           >
             <div className="space-y-4">
               <p className="text-gray-300 text-lg leading-relaxed">
-                Full Stack Developer with over eight+ years of experience, seeking a full-time role to tackle complex
+                Full Stack Developer with 5 years of experience, seeking a full-time role to tackle complex
                 challenges. I specialize in leveraging technical expertise, strong interpersonal abilities, and creative
                 problem-solving to deliver innovative solutions.
               </p>
@@ -129,7 +129,7 @@ export default function About() {
                   </div>
                   <h4 className="text-white font-semibold">Experience</h4>
                 </div>
-                <p className="text-gray-300">8+ Years</p>
+                <p className="text-gray-300">Nearly 5 Years</p>
                 <p className="text-sm text-blue-400">Full Stack Development</p>
               </motion.div>
 

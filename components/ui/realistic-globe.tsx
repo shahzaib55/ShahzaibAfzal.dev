@@ -240,7 +240,7 @@ export default function RealisticGlobe() {
           whileHover={{ scale: 1.1 }}
         >
           <div className="flex items-center justify-center h-full">
-            <span className="text-white font-bold text-xl">WO</span>
+            <span className="text-white font-bold text-xl">SA</span>
           </div>
 
           {/* Inner highlight */}

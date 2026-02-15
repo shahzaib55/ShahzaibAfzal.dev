@@ -47,7 +47,7 @@ export default function Navbar() {
           <motion.div className="flex-shrink-0" whileHover={{ scale: 1.05 }} whileTap={{ scale: 0.95 }}>
             <div className="relative">
               <div className="w-12 h-12 rounded-xl bg-gradient-to-r from-purple-600 to-violet-600 flex items-center justify-center">
-                <span className="text-white font-bold text-lg">WO</span>
+                <span className="text-white font-bold text-lg">SA</span>
               </div>
               <div className="absolute inset-0 rounded-xl bg-gradient-to-r from-purple-600 to-violet-600 opacity-20 blur-lg" />
             </div>

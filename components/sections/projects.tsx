@@ -7,6 +7,133 @@ import { ExternalLink, Github, Code, Zap, Eye, Star } from "lucide-react"
 
 const projects = [
   {
+    title: "Monos",
+    description: "Monos Travel & Luggage: A premium direct-to-consumer travel brand.",
+    longDescription: "The site uses a 'headless' architecture to deliver an incredibly fast, app-like shopping experience that handles high-resolution media without slowing down. It provides a seamless journey from browsing to high-volume checkout.",
+    image: "/projects/monos.png",
+    technologies: ["Next.js", "React", "Shopify Plus", "Sanity CMS", "Framer Motion", "Vercel"],
+    features: [
+      "Instant page transitions (no reloading white flash)",
+      "Smooth, interactive product galleries and color pickers",
+      "\"Bundle Builder\" for mixing and matching luggage sets",
+      "Real-time inventory syncing with high-volume checkout"
+    ],
+    category: "Full Stack / E-Commerce / Direct-to-Consumer",
+    status: "Completed",
+    github: "#",
+    demo: "https://monos.com",
+    color: "from-gray-700 to-gray-900"
+  },
+  {
+    title: "HexClad Hybrid Cookware",
+    description: "A high-performance e-commerce store for a viral cookware brand.",
+    longDescription: "It combines rich video storytelling with a seamless checkout flow, designed to convert traffic from TV and social media ads instantly. Features video-heavy landing pages and custom upsell drawers.",
+    image: "/projects/hexclad.png",
+    technologies: ["Next.js", "Shopify", "Tailwind CSS", "PostgreSQL", "AWS Lambda"],
+    features: [
+      "Video-heavy landing pages that load instantly",
+      "Custom 'Upsell' cart drawers to increase order value",
+      "Interactive technology breakdowns (3D/Scroll interactions)",
+      "Global currency and shipping localization"
+    ],
+    category: "Full Stack / E-Commerce / Brand",
+    status: "Completed",
+    github: "#",
+    demo: "https://hexclad.com",
+    color: "from-amber-600 to-orange-700"
+  },
+  {
+    title: "Cowboy Electric Bikes",
+    description: "A luxury product website using cinema-grade animations to sell high-end electric bikes.",
+    longDescription: "The site creates an emotional experience through 'scrollytelling,' where the product creates itself as the user scrolls. Features 3D product visualization and geolocation test ride scheduling.",
+    image: "/projects/cowboy.png",
+    technologies: ["Next.js", "Contentful", "Shopify", "WebGL / Three.js", "TypeScript"],
+    features: [
+      "3D product visualization in the browser",
+      "Scroll-triggered video playback and text animations",
+      "'Book a Test Ride' geolocation scheduling system",
+      "Integration with bike app data (stats display)"
+    ],
+    category: "Full Stack / Mobility / Brand",
+    status: "Completed",
+    github: "#",
+    demo: "https://cowboy.com",
+    color: "from-purple-600 to-violet-600"
+  },
+  {
+    title: "Othership",
+    description: "Othership Workspace Scheduler (HWMS) A professional Hybrid Work Management System designed for companies.",
+    longDescription: "A high-performance dashboard where employees book desks, schedule office days, and coordinate with coworkers in real-time. Designed for companies managing remote, in-office, and hybrid teams.",
+    image: "/projects/othership.png",
+    technologies: ["React", "Next.js", "Node.js", "PostgreSQL", "Google & Apple OAuth", "Okta", "Vercel", "Tailwind CSS"],
+    features: [
+      "Interactive office floor plan and desk booking system",
+      "Coworker 'Presence' tracking (real-time)",
+      "Enterprise SSO integration (Okta, Google, Apple)",
+      "Hybrid team scheduling and event notification system",
+      "Analytics dashboard for office usage"
+    ],
+    category: "Full Stack / SaaS / Workspace Management",
+    status: "Completed",
+    github: "#",
+    demo: "#",
+    color: "from-purple-600 to-violet-600"
+  },
+  {
+    title: "Magic Spoon Cereal",
+    description: "A vibrant, high-traffic subscription e-commerce site.",
+    longDescription: "It utilizes a custom 'Build Your Box' interface that gamifies the purchasing process, encouraging users to buy bundles rather than single items. Detailed physics-based UI animations enhance the experience.",
+    image: "/projects/magicspoon.png",
+    technologies: ["React", "Next.js", "Shopify", "Recharge", "Builder.io", "Vercel"],
+    features: [
+      "Custom 'Box Builder' interactive component",
+      "Subscription management and recurring billing integration",
+      "Fun, physics-based UI animations (hover effects)",
+      "A/B testing framework for landing page optimization"
+    ],
+    category: "Full Stack / E-Commerce / Subscription",
+    status: "Completed",
+    github: "#",
+    demo: "https://magicspoon.com",
+    color: "from-purple-600 to-violet-600"
+  },
+  {
+    title: "Hodinkee",
+    description: "A hybrid platform merging a digital magazine with a luxury e-commerce marketplace.",
+    longDescription: "A unified ecosystem that links editorial content with purchasable products. Features high-resolution image zooming, a unified search engine, and an insurance quote calculator.",
+    image: "/projects/hodinkee.png",
+    technologies: ["React", "Node.js", "Ruby on Rails", "GraphQL", "Elasticsearch"],
+    features: [
+      "Unified search across articles, shop, and insurance services",
+      "High-resolution image zooming for detailed product inspection",
+      "Insurance quote calculator integrated into the site",
+      "User profiles with 'Watch Collection' management tools"
+    ],
+    category: "Full Stack / Media / Marketplace",
+    status: "Completed",
+    github: "#",
+    demo: "https://hodinkee.com",
+    color: "from-purple-600 to-violet-600"
+  },
+  {
+    title: "Crumbl Cookies",
+    description: "A nationwide food ordering platform managing a weekly rotating menu.",
+    longDescription: "Focuses on mobile-first ordering, location services, and delivery logistics across hundreds of franchise locations. Features dynamic menu management and complex scheduling logic.",
+    image: "/projects/crumblcookies.png",
+    technologies: ["Next.js", "React", "AWS", "Node.js", "Google Maps API", "Stripe"],
+    features: [
+      "Geolocation to find nearest store and specific menu",
+      "'Weekly Rotating Menu' dynamic content management",
+      "Complex delivery vs. pickup scheduling logic",
+      "Gift gifting and loyalty point tracking system"
+    ],
+    category: "Full Stack / Food Service / Franchise",
+    status: "Completed",
+    github: "#",
+    demo: "https://crumblcookies.com",
+    color: "from-purple-600 to-violet-600"
+  },
+  {
     title: "Flush Warranty",
     description: "A warranty-management web application built with modern stack integration.",
     longDescription: "Flush Warranty is a full-fledged web application designed to streamline warranty claims, customer interactions, and inspections. Built using React on the the front end, it offers a clean, responsive UI. On the backend / workflow side, it integrates with the marketing / CRM platform GoHighLevel (Go High Level) to manage leads, automate communications, follow-ups, and workflow automation (e.g. sending inspection offers, tracking claims).",
@@ -23,7 +150,7 @@ const projects = [
     status: "Completed",
     github: "# (or insert your repo link)",
     demo: "https://flushwarranty.com",
-    color: "from-blue-500 to-cyan-600"
+    color: "from-purple-600 to-violet-600"
   },
 
   {
@@ -44,7 +171,7 @@ const projects = [
     status: "Completed",
     github: "#",
     demo: "https://thegiftguide.com",
-    color: "from-emerald-500 to-green-600"
+    color: "from-purple-600 to-violet-600"
   },
 
   {
@@ -66,7 +193,7 @@ const projects = [
     status: "Completed",
     github: "#",
     demo: "https://allstarsmb.com",
-    color: "from-purple-500 to-violet-600"
+    color: "from-purple-600 to-violet-600"
   }
   ,
   {
@@ -88,7 +215,7 @@ const projects = [
     status: "Completed",
     github: "#",
     demo: "https://mystoryvault.co",
-    color: "from-orange-500 to-red-600"
+    color: "from-purple-600 to-violet-600"
   }
   ,
   {
@@ -107,7 +234,7 @@ const projects = [
     status: "Completed",
     github: "#",
     demo: "https://corecashoffer.com",
-    color: "from-pink-500 to-rose-600"
+    color: "from-purple-600 to-violet-600"
   }
   ,
   {
@@ -128,7 +255,7 @@ const projects = [
     status: "Completed",
     github: "https://github.com/AbdulHaye/act-of-sharing-frontend",
     demo: "#",
-    color: "from-indigo-500 to-blue-600"
+    color: "from-purple-600 to-violet-600"
   }
   ,
   {
@@ -150,7 +277,7 @@ const projects = [
     status: "Completed",
     github: "#",
     demo: "https://rapidskip.us",
-    color: "from-teal-500 to-cyan-600"
+    color: "from-purple-600 to-violet-600"
   }
   ,
   {
@@ -169,7 +296,7 @@ const projects = [
     status: "Completed",
     github: "#",
     demo: "#",
-    color: "from-yellow-500 to-orange-600"
+    color: "from-purple-600 to-violet-600"
   }
   ,
   {
@@ -188,7 +315,7 @@ const projects = [
     status: "In Progress",
     github: "https://github.com/aifrondendclient/aifrondendclient",
     demo: "#",
-    color: "from-green-500 to-emerald-600"
+    color: "from-purple-600 to-violet-600"
   }
   ,
   /*
@@ -232,7 +359,7 @@ const projects = [
     status: "Completed",
     github: "#",
     demo: "https://cullinan-clean.vercel.app",
-    color: "from-red-500 to-pink-600"
+    color: "from-purple-600 to-violet-600"
   }
   ,
 ]
@@ -280,7 +407,7 @@ export default function Projects() {
               transition={{ duration: 0.8, delay: index * 0.1 }}
               className="group relative"
             >
-              <div className="relative bg-gradient-to-br from-gray-800/30 to-gray-900/50 rounded-2xl border border-gray-700/30 hover:border-purple-500/30 transition-all duration-500 overflow-hidden flex flex-col h-full">
+              <div className="relative bg-gradient-to-br from-gray-800/30 to-gray-900/50 rounded-2xl border border-gray-700/30 hover:border-purple-500/30 transition-all duration-500 overflow-hidden flex flex-col h-full shadow-lg hover:shadow-purple-500/5">
                 {/* Background gradient */}
                 <div className="absolute inset-0 bg-gradient-to-br from-purple-600/5 to-violet-600/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
 
@@ -302,7 +429,7 @@ export default function Projects() {
                       {project.status}
                     </span>
                     <span
-                      className={`px-3 py-1 bg-gradient-to-r ${project.color} text-white text-xs font-medium rounded-full`}
+                      className="px-3 py-1 bg-gradient-to-r from-purple-600 to-violet-600 text-white text-xs font-medium rounded-full shadow-lg shadow-purple-900/20"
                     >
                       {project.category}
                     </span>
@@ -311,7 +438,7 @@ export default function Projects() {
                   {/* Quick actions */}
                   <div className="absolute top-4 right-4 flex gap-2 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
                     <motion.button
-                      className="w-10 h-10 bg-gray-900/80 backdrop-blur-sm rounded-full flex items-center justify-center text-white hover:bg-purple-600 transition-colors duration-200"
+                      className="w-10 h-10 bg-gray-900/80 backdrop-blur-sm rounded-full flex items-center justify-center text-white hover:bg-purple-600 transition-all duration-200"
                       whileHover={{ scale: 1.1 }}
                       whileTap={{ scale: 0.9 }}
                       onClick={() => setSelectedProject(selectedProject === index ? null : index)}
@@ -413,7 +540,7 @@ export default function Projects() {
                         href={project.demo}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className={`flex items-center px-6 py-3 bg-gradient-to-r ${project.color} text-white rounded-xl text-sm font-medium transition-all duration-300 group/btn`}
+                        className="flex items-center px-6 py-3 bg-gradient-to-r from-purple-600 to-violet-600 text-white rounded-xl text-sm font-medium transition-all duration-300 group/btn shadow-lg shadow-purple-900/30 overflow-hidden relative"
                         whileHover={{ scale: 1.05 }}
                         whileTap={{ scale: 0.95 }}
                       >
@@ -422,16 +549,28 @@ export default function Projects() {
                           className="mr-2 group-hover/btn:rotate-12 transition-transform duration-200"
                         />
                         Live Demo
+                        <motion.div
+                          className="absolute inset-0 bg-white/20"
+                          initial={{ x: "-100%" }}
+                          whileHover={{ x: "100%" }}
+                          transition={{ duration: 0.5 }}
+                        />
                       </motion.a>
                     ) : (
                       <motion.button
                         onClick={(e) => e.preventDefault()}
-                        className={`flex items-center px-6 py-3 bg-gradient-to-r ${project.color} text-white rounded-xl text-sm font-medium transition-all duration-300 group/btn`}
+                        className="flex items-center px-6 py-3 bg-gradient-to-r from-purple-600 to-violet-600 text-white rounded-xl text-sm font-medium transition-all duration-300 group/btn shadow-lg shadow-purple-900/30 overflow-hidden relative"
                         whileHover={{ scale: 1.05 }}
                         whileTap={{ scale: 0.95 }}
                       >
                         <ExternalLink size={16} className="mr-2 group-hover/btn:rotate-12 transition-transform duration-200" />
                         Live Demo
+                        <motion.div
+                          className="absolute inset-0 bg-white/20"
+                          initial={{ x: "-100%" }}
+                          whileHover={{ x: "100%" }}
+                          transition={{ duration: 0.5 }}
+                        />
                       </motion.button>
                     )}
                   </div>

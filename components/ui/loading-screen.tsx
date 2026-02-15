@@ -44,7 +44,7 @@ export default function LoadingScreen() {
               animate={{ rotate: -360 }}
               transition={{ duration: 4, repeat: Number.POSITIVE_INFINITY, ease: "linear" }}
             >
-              <span className="text-white font-bold text-xl">WO</span>
+              <span className="text-white font-bold text-xl">SA</span>
             </motion.div>
           </div>
         </motion.div>
@@ -54,7 +54,7 @@ export default function LoadingScreen() {
           animate={{ y: 0, opacity: 1 }}
           transition={{ delay: 0.5, duration: 0.8 }}
         >
-          <h1 className="text-3xl font-bold text-white mb-2">WALID OMAR</h1>
+          <h1 className="text-3xl font-bold text-white mb-2">Shahzaib Afzal</h1>
           <p className="text-purple-400 text-lg mb-8">Full Stack Developer</p>
 
           {/* Loading dots */}

@@ -76,7 +76,7 @@ export default function Hero() {
               I'm{" "}
               <span className="relative">
                 <span className="bg-gradient-to-r from-purple-400 via-violet-400 to-purple-400 bg-clip-text text-transparent">
-                  Walid Omar
+                  Shahzaib
                 </span>
                 <motion.div
                   className="absolute -bottom-2 left-0 right-0 h-1 bg-gradient-to-r from-purple-500 to-violet-600 rounded-full"
@@ -102,7 +102,7 @@ export default function Hero() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.8, delay: 1 }}
             >
-              Crafting innovative digital solutions with 8+ years of expertise in modern web technologies. Transforming
+              Crafting innovative digital solutions with 5 years of expertise in modern web technologies. Transforming
               ideas into scalable, high-performance applications.
             </motion.p>
 
@@ -146,7 +146,7 @@ export default function Hero() {
               transition={{ duration: 0.8, delay: 1.4 }}
             >
               {[
-                { icon: Mail, href: "mailto:walid.omar.dev@gmail.com", label: "Email" },
+                { icon: Mail, href: "mailto:safzal.web@gmail.com", label: "Email" },
                 { icon: Github, href: "https://github.com/shahzaib-afzal-dev", label: "GitHub" },
                 { icon: Linkedin, href: "https://www.linkedin.com/in/shahzaib-afzal-dev", label: "LinkedIn" },
               ].map((social, index) => (

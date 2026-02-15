@@ -14,13 +14,13 @@ const inter = Inter({
 })
 
 export const metadata: Metadata = {
-  title: "Walid Omar - Full Stack Developer",
+  title: "Shahzaib Afzal - Full Stack Developer",
   description:
-    "Professional portfolio of Walid Omar, a skilled Full Stack Developer with expertise in React, Node.js, and modern web technologies.",
+    "Professional portfolio of Shahzaib Afzal, a skilled Full Stack Developer with expertise in React, Node.js, and modern web technologies.",
   keywords: "Full Stack Developer, React, Node.js, JavaScript, Web Development, Software Engineer",
-  authors: [{ name: "Walid Omar" }],
+  authors: [{ name: "Shahzaib Afzal" }],
   openGraph: {
-    title: "Walid Omar - Full Stack Developer",
+    title: "Shahzaib Afzal - Full Stack Developer",
     description: "Professional portfolio showcasing modern web development projects and expertise",
     type: "website",
   },

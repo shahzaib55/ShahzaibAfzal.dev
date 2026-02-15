@@ -79,10 +79,10 @@ export default function Contact() {
     {
       icon: Mail,
       title: "Email",
-      value: "walid.omar.dev@gmail.com",
+      value: "safzal.web@gmail.com",
       description: "Send me an email anytime!",
       color: "from-blue-500 to-cyan-600",
-      href: "mailto:walid.omar.dev@gmail.com",
+      href: "mailto:safzal.web@gmail.com",
     },
     {
       icon: MapPin,
@@ -310,7 +310,7 @@ export default function Contact() {
         className="mt-20 pt-8 border-t border-gray-700/30 text-center"
       >
         <div className="flex flex-col sm:flex-row items-center justify-between max-w-7xl mx-auto px-6 lg:px-8">
-          <p className="text-gray-400 mb-4 sm:mb-0">© 2026 Walid Omar. All rights reserved.</p>
+          <p className="text-gray-400 mb-4 sm:mb-0">© 2026 Shahzaib Afzal. All rights reserved.</p>
           <p className="text-gray-500 text-sm">Crafting exceptional digital experiences through innovation and precision.</p>
         </div>
       </motion.div>
